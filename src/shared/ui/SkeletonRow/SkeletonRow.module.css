@@ -1,0 +1,38 @@
+.row {
+  display: grid;
+  grid-template-columns: 332px 332px 332px;
+  column-gap: 50px;
+
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  line-height: 19px;
+}
+
+.cell {
+  min-width: 0;
+}
+
+.cell:first-child {
+  padding-left: 14px;
+}
+.cell:last-child {
+  padding-right: 14px;
+}
+
+.skel {
+  height: 14px;
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.14) 50%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.05s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
